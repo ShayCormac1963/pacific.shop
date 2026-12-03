@@ -258,7 +258,7 @@
     {
       id: "bay1",
       era: 1,
-      stageImg: "assets/img/mech-stage-clean.jpg",
+      stageImg: "assets/img/mech-gipsy.webp?v=5",
       pid: "pr-sol-300",
       cutout: "assets/img/cutouts/pr-sol-300.png",
       code: "MARK-III",
@@ -275,7 +275,7 @@
     {
       id: "bay2",
       era: 1,
-      stageImg: "assets/img/mech-crimson.webp",
+      stageImg: "assets/img/mech-crimson.webp?v=5",
       pid: "pr-app-bula",
       cutout: "assets/img/cutouts/pr-app-bula.png",
       code: "MARK-IV",
@@ -292,7 +292,7 @@
     {
       id: "bay3",
       era: 1,
-      stageImg: "assets/img/mech-cherno.webp",
+      stageImg: "assets/img/mech-cherno.webp?v=5",
       pid: "pr-hw-pmp",
       cutout: "assets/img/cutouts/pr-hw-pmp.png",
       code: "MARK-I",
@@ -309,7 +309,7 @@
     {
       id: "bay4",
       era: 1,
-      stageImg: "assets/img/mech-striker.webp",
+      stageImg: "assets/img/mech-striker.webp?v=5",
       pid: "pr-sol-fan",
       cutout: "assets/img/cutouts/pr-sol-fan.png",
       code: "MARK-V",
@@ -326,7 +326,7 @@
     {
       id: "bay5",
       era: 1,
-      stageImg: "assets/img/mech-coyote.webp",
+      stageImg: "assets/img/mech-coyote.webp?v=5",
       pid: "pr-hw-tarp",
       cutout: "assets/img/cutouts/pr-hw-tarp.png",
       code: "MARK-I",
@@ -343,7 +343,7 @@
     {
       id: "bay6",
       era: 2,
-      stageImg: "assets/img/mech-avenger.webp",
+      stageImg: "assets/img/mech-avenger.webp?v=5",
       pid: "pr-sol-kit",
       cutout: "assets/img/cutouts/pr-sol-kit.png",
       code: "MARK-VI",
@@ -360,7 +360,7 @@
     {
       id: "bay7",
       era: 2,
-      stageImg: "assets/img/mech-athena.webp",
+      stageImg: "assets/img/mech-athena.webp?v=5",
       pid: "pr-app-drs",
       cutout: "assets/img/cutouts/pr-app-drs.png",
       code: "MARK-VI",
@@ -377,7 +377,7 @@
     {
       id: "bay8",
       era: 2,
-      stageImg: "assets/img/mech-phoenix.webp",
+      stageImg: "assets/img/mech-phoenix.webp?v=5",
       pid: "pr-hw-kit",
       cutout: "assets/img/cutouts/pr-hw-kit.png",
       code: "MARK-V",
@@ -394,7 +394,7 @@
     {
       id: "bay9",
       era: 2,
-      stageImg: "assets/img/mech-bravo.webp",
+      stageImg: "assets/img/mech-bravo.webp?v=5",
       pid: "pr-sol-lan",
       cutout: "assets/img/cutouts/pr-sol-lan.png",
       code: "MARK-VI",
@@ -402,7 +402,7 @@
       tab: { en: "Guardian Bravo · Solar Lantern", zh: "英勇保护者 · 露营太阳能灯" },
       mode: { en: "GUARDIAN BRAVO · ARC SHIELD", zh: "英勇保护者 · 电弧光环守护舱" },
       watermark: "GUARDIAN BRAVO // MK-VI",
-      rim: "#60a5fa",
+      rim: "#e11d48",
       holo: "#38bdf8",
       leftTitle: { en: "360° // DROP-PROOF CAMP LIGHT", zh: "360° // 抗摔防水应急手提营灯" },
       leftDesc: { en: "Top solar cap + crank backup + emergency USB port.", zh: "顶部光伏板+手摇应急充电，夜航捕鱼必备。" },
@@ -411,7 +411,7 @@
     {
       id: "bay10",
       era: 2,
-      stageImg: "assets/img/mech-obsidian.webp",
+      stageImg: "assets/img/mech-obsidian.webp?v=5",
       pid: "pr-hw-cut",
       cutout: "assets/img/cutouts/pr-hw-cut.png",
       code: "MARK-X",
