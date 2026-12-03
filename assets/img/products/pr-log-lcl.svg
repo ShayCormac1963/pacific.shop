@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" width="700" height="700">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060b16"/>
+      <stop offset="55%" stop-color="#0a152a"/>
+      <stop offset="100%" stop-color="#0d2342"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.3" cy="0.35" r="0.55">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="0.5" cy="0.32" r="0.35">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cyanGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <pattern id="grid" width="35" height="35" patternUnits="userSpaceOnUse">
+      <path d="M 35 0 L 0 0 0 35" fill="none" stroke="#1e3a5f" stroke-width="0.8" stroke-opacity="0.32"/>
+    </pattern>
+  </defs>
+
+  <!-- 背景与工程网格 -->
+  <rect width="700" height="700" fill="url(#bg)"/>
+  <rect width="700" height="700" fill="url(#grid)"/>
+  <rect width="700" height="700" fill="url(#glowCyan)"/>
+  <rect width="700" height="700" fill="url(#glowAmber)"/>
+
+  <!-- 外框装饰角标 -->
+  <path d="M40 70V40h30M630 40h30v30M40 630v30h30M630 660h30v-30" fill="none" stroke="#06b6d4" stroke-width="2.5" stroke-opacity="0.65"/>
+
+  <!-- 居中顶部徽章（避开左右 HTML 角标） -->
+  <rect x="195" y="72" width="310" height="34" rx="17" fill="#0f1d36" stroke="#06b6d4" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="218" cy="89" r="5" fill="#22d3ee"/>
+  <text x="360" y="94" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" letter-spacing="1.2">MECH ESCORT LCL · 20–35D</text>
+
+  <!-- 后方巨型护航机甲半身剪影（深蓝钢甲 + 琥珀金面罩 + 胸口涡轮） -->
+  <g transform="translate(170, 118)" opacity="0.88">
+    <!-- 左肩甲与右肩甲 -->
+    <polygon points="10,165 65,105 125,112 115,185 18,195" fill="#10223d" stroke="#22d3ee" stroke-width="2" stroke-opacity="0.6"/>
+    <polygon points="350,165 295,105 235,112 245,185 342,195" fill="#10223d" stroke="#22d3ee" stroke-width="2" stroke-opacity="0.6"/>
+    <path d="M30 148 L75 118 M330 148 L285 118" stroke="#f59e0b" stroke-width="3" stroke-opacity="0.75"/>
+    <!-- 躯干主装甲 -->
+    <polygon points="118,108 242,108 258,215 102,215" fill="#0d1b33" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.55"/>
+    <!-- 头部机甲头盔 -->
+    <polygon points="154,48 180,32 206,48 202,96 180,104 158,96" fill="#13294b" stroke="#22d3ee" stroke-width="2.2"/>
+    <path d="M163 40 L169 24 M197 40 L191 24" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- 发光琥珀金宽面罩 -->
+    <polygon points="161,62 180,56 199,62 195,73 180,70 165,73" fill="#fbbf24"/>
+    <!-- 胸口核动力涡轮 -->
+    <circle cx="180" cy="156" r="28" fill="#071120" stroke="#f59e0b" stroke-width="3"/>
+    <circle cx="180" cy="156" r="18" fill="#f97316" fill-opacity="0.4" stroke="#fbbf24" stroke-width="2"/>
+    <circle cx="180" cy="156" r="7" fill="#fef08a"/>
+    <path d="M180 134v12M180 166v12M158 156h12M190 156h12" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- 前景等距集装箱货轮 -->
+  <g transform="translate(80, 215)">
+    <ellipse cx="270" cy="242" rx="235" ry="18" fill="#06b6d4" fill-opacity="0.16"/>
+    <path d="M35 234 Q150 222 270 234 T505 234" fill="none" stroke="#22d3ee" stroke-width="2" stroke-opacity="0.65"/>
+    <!-- 船体 -->
+    <path d="M45 178 L445 178 L505 216 L468 234 L78 234 L35 198 Z" fill="#0f2544" stroke="#22d3ee" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M62 210 L478 210" stroke="#f59e0b" stroke-width="3"/>
+    <!-- 驾驶台 -->
+    <path d="M368 112 L424 112 L430 178 L368 178 Z" fill="#162d4d" stroke="#38bdf8" stroke-width="2"/>
+    <rect x="380" y="124" width="32" height="12" rx="3" fill="#22d3ee" fill-opacity="0.8"/>
+    <rect x="394" y="84" width="10" height="28" rx="2" fill="#f59e0b"/>
+    <!-- 集装箱矩阵 -->
+    <g stroke="#070c18" stroke-width="2">
+      <rect x="86" y="144" width="64" height="33" rx="3" fill="#0284c7"/>
+      <rect x="152" y="144" width="64" height="33" rx="3" fill="#0ea5e9"/>
+      <rect x="218" y="144" width="64" height="33" rx="3" fill="#d97706"/>
+      <rect x="284" y="144" width="64" height="33" rx="3" fill="#0369a1"/>
+      <rect x="114" y="110" width="64" height="33" rx="3" fill="#f59e0b"/>
+      <rect x="180" y="110" width="64" height="33" rx="3" fill="#06b6d4"/>
+      <rect x="246" y="110" width="64" height="33" rx="3" fill="#1d4ed8"/>
+    </g>
+  </g>
+
+  <!-- 底部航线轨迹卡片 -->
+  <rect x="64" y="492" width="572" height="136" rx="22" fill="#0b1426" fill-opacity="0.94" stroke="#1e3a5f" stroke-width="2"/>
+  <circle cx="116" cy="544" r="10" fill="#22d3ee"/>
+  <circle cx="116" cy="544" r="17" fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="116" y="582" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="800">GZ / SZ</text>
+
+  <line x1="146" y1="544" x2="520" y2="544" stroke="url(#cyanGold)" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/>
+  <polygon points="528,544 508,533 508,555" fill="#f59e0b"/>
+  <rect x="274" y="524" width="140" height="36" rx="18" fill="#13223b" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="344" y="547" text-anchor="middle" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="800" letter-spacing="1">DIRECT LCL</text>
+
+  <circle cx="574" cy="544" r="10" fill="#f59e0b"/>
+  <circle cx="574" cy="544" r="17" fill="none" stroke="#f59e0b" stroke-opacity="0.4" stroke-width="2"/>
+  <text x="574" y="582" text-anchor="middle" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="800">HONIARA</text>
+  <text x="350" y="612" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.5">CONSOLIDATION · ISPM-15 · PORT CLEARANCE</text>
+</svg>

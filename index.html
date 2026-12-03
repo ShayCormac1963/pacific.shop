@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>PACIFIC RIM · China Direct to Solomon Islands (Honiara) Wholesale &amp; LCL</title>
+  <meta name="description" content="PACIFIC RIM — China direct wholesale sourcing, community group-buy catalog &amp; LCL sea freight consolidation to Honiara Port, Solomon Islands." />
+  <meta name="theme-color" content="#070b14" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='32,4 56,16 58,44 32,60 6,44 8,16' fill='%230b1326' stroke='%2306b6d4' stroke-width='3.5'/%3E%3Cpath d='M16 26 L32 21 L48 26 L44 34 L32 31 L20 34 Z' fill='%23fbbf24'/%3E%3Cpath d='M22 44 L32 49 L42 44' fill='none' stroke='%2322d3ee' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("pr_theme") || "dark";
+        var l = localStorage.getItem("pr_lang") || "en";
+        document.documentElement.setAttribute("data-theme", t);
+        document.documentElement.setAttribute("lang", l === "zh" ? "zh-CN" : "en");
+        var m = document.querySelector('meta[name="theme-color"]');
+        if (m) m.setAttribute("content", t === "dark" ? "#070b14" : "#f8fafc");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css?v=2" />
+</head>
+<body>
+  <a class="skip" href="#app" id="skipLink">Skip to content</a>
+
+  <!-- 顶部滚动公告条 -->
+  <div class="announce" role="region" aria-label="Service Highlights">
+    <div class="container announce__track" id="announceTrack"></div>
+  </div>
+
+  <!-- 吸顶顶栏 -->
+  <header class="header" id="header">
+    <div class="container header__row">
+      <button class="icon-btn only-mobile" id="menuBtn" aria-label="Menu" data-icon="menu"></button>
+
+      <a href="#/" class="logo" aria-label="PACIFIC RIM Home">
+        <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="prGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#06b6d4" />
+              <stop offset="100%" stop-color="#f59e0b" />
+            </linearGradient>
+          </defs>
+          <!-- 原创重工机甲头盔金属轮廓 -->
+          <polygon points="24,3 41,11 43,32 24,45 5,32 7,11" fill="#0d182e" stroke="url(#prGrad)" stroke-width="2.2" stroke-linejoin="round" />
+          <path d="M13 11 L16 6 M35 11 L32 6" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" />
+          <path d="M11 20 L24 16 L37 20 L34 26 L24 23.5 L14 26 Z" fill="#fbbf24" />
+          <path d="M15 32 L24 36.5 L33 32" fill="none" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" />
+          <circle cx="24" cy="11.5" r="2" fill="#22d3ee" />
+        </svg>
+        <span class="logo__text">
+          <b>PACIFIC RIM</b>
+          <small id="brandSub">CHINA → HONIARA SUPPLY CHAIN</small>
+        </span>
+      </a>
+
+      <div class="search" id="search">
+        <span class="search__icon" data-icon="search"></span>
+        <input id="searchInput" type="search" autocomplete="off" placeholder="Search solar lights, tarps, Bula shirts, SKU…" aria-label="Search catalog" />
+        <kbd class="search__kbd">/</kbd>
+        <div class="search__panel" id="searchPanel" role="listbox"></div>
+      </div>
+
+      <div class="header__actions">
+        <button class="icon-btn only-mobile" id="searchBtnMobile" aria-label="Search" data-icon="search"></button>
+
+        <!-- 币种三态切换 (桌面端) -->
+        <div class="seg hide-mobile" id="currGroup" role="group" aria-label="Currency">
+          <button type="button" data-curr="USD">USD</button>
+          <button type="button" data-curr="SBD">SBD</button>
+          <button type="button" data-curr="RMB">RMB</button>
+        </div>
+
+        <!-- 语言切换 -->
+        <button class="pill-btn hide-mobile" id="langBtn" type="button" aria-label="Switch Language">中文</button>
+
+        <!-- 黑夜/白天切换 -->
+        <button class="icon-btn theme-toggle" id="themeBtn" type="button" aria-label="Toggle theme">
+          <span class="theme-toggle__sun" data-icon="sun"></span>
+          <span class="theme-toggle__moon" data-icon="moon"></span>
+        </button>
+
+        <!-- 采购/询盘清单按钮 -->
+        <button class="cart-btn" id="cartBtn" type="button" aria-label="Order Quote List">
+          <span data-icon="bag"></span>
+          <span class="cart-btn__total" id="cartTotalHeader">$0.00</span>
+          <i class="badge" id="cartCount" hidden>0</i>
+        </button>
+      </div>
+    </div>
+
+    <!-- 手机端快捷切换条 (语言 + 币种) -->
+    <div class="mobile-bar only-mobile-bar">
+      <div class="container mobile-bar__row">
+        <div class="seg seg--sm" id="currGroupMobile" role="group" aria-label="Currency">
+          <button type="button" data-curr="USD">USD</button>
+          <button type="button" data-curr="SBD">SBD</button>
+          <button type="button" data-curr="RMB">RMB</button>
+        </div>
+        <button class="pill-btn pill-btn--sm" id="langBtnMobile" type="button">切换中文</button>
+      </div>
+    </div>
+
+    <!-- 类目导航条 -->
+    <nav class="catnav hide-mobile" aria-label="Categories">
+      <div class="container catnav__row" id="catnav"></div>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <!-- 专业页脚 -->
+  <footer class="footer" id="footer"></footer>
+
+  <!-- 悬浮双快捷咨询按钮 (WhatsApp + Messenger) -->
+  <div class="fab-stack" aria-label="Direct Contact">
+    <a class="fab fab--ms" id="fabMessenger" href="https://m.me/pacificrimdirect" target="_blank" rel="noopener" aria-label="Chat on Messenger" data-icon="messenger"></a>
+    <a class="fab fab--wa" id="fabWhatsapp" href="https://wa.me/8613800000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-icon="whatsapp"></a>
+  </div>
+
+  <!-- 遮罩与侧边采购/询盘抽屉 -->
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer drawer--right" id="cartDrawer" aria-label="Order & Quote List" aria-hidden="true">
+    <div class="drawer__head">
+      <h3 id="drawerTitle">Order &amp; Quote List <span class="muted" id="cartHeadCount"></span></h3>
+      <button class="icon-btn" data-close aria-label="Close" data-icon="x"></button>
+    </div>
+    <div class="drawer__body" id="cartBody"></div>
+    <div class="drawer__foot" id="cartFoot"></div>
+  </aside>
+
+  <!-- 手机端侧边菜单 -->
+  <aside class="drawer drawer--left" id="menuDrawer" aria-label="Mobile Menu" aria-hidden="true">
+    <div class="drawer__head">
+      <h3 id="menuTitle">Menu</h3>
+      <button class="icon-btn" data-close aria-label="Close" data-icon="x"></button>
+    </div>
+    <div class="drawer__body" id="menuBody"></div>
+  </aside>
+
+  <!-- 快速预览弹窗 -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__card" id="modalCard"></div>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="data/catalog.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

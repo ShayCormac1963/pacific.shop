@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" width="700" height="700">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060b16"/>
+      <stop offset="55%" stop-color="#0b152a"/>
+      <stop offset="100%" stop-color="#0f2342"/>
+    </linearGradient>
+    <radialGradient id="glowC2" cx="0.65" cy="0.32" r="0.55">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowA2" cx="0.28" cy="0.72" r="0.45">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="laserBeam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.03"/>
+    </linearGradient>
+    <pattern id="grid2" width="35" height="35" patternUnits="userSpaceOnUse">
+      <path d="M 35 0 L 0 0 0 35" fill="none" stroke="#1e3a5f" stroke-width="0.8" stroke-opacity="0.32"/>
+    </pattern>
+  </defs>
+
+  <!-- 背景与工程网格 -->
+  <rect width="700" height="700" fill="url(#bg2)"/>
+  <rect width="700" height="700" fill="url(#grid2)"/>
+  <rect width="700" height="700" fill="url(#glowC2)"/>
+  <rect width="700" height="700" fill="url(#glowA2)"/>
+
+  <!-- 四角科技标线 -->
+  <path d="M40 70V40h30M630 40h30v30M40 630v30h30M630 660h30v-30" fill="none" stroke="#06b6d4" stroke-width="2.5" stroke-opacity="0.65"/>
+
+  <!-- 居中徽章（避开左右角标） -->
+  <rect x="190" y="72" width="320" height="34" rx="17" fill="#0f1d36" stroke="#06b6d4" stroke-opacity="0.55" stroke-width="1.5"/>
+  <circle cx="212" cy="89" r="5" fill="#22d3ee"/>
+  <text x="358" y="94" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" letter-spacing="1.2">ROBOTIC QC · 1688 HUB</text>
+
+  <!-- 上方蓝金工业机械质检臂 -->
+  <g transform="translate(150, 118)">
+    <!-- 底座挂臂 -->
+    <rect x="275" y="0" width="84" height="22" rx="6" fill="#13294b" stroke="#22d3ee" stroke-width="2"/>
+    <path d="M315 22 L250 74" stroke="#38bdf8" stroke-width="16" stroke-linecap="round"/>
+    <path d="M315 22 L250 74" stroke="#0b152a" stroke-width="6" stroke-linecap="round"/>
+    <!-- 关节 1 -->
+    <circle cx="250" cy="74" r="15" fill="#1e293b" stroke="#f59e0b" stroke-width="3"/>
+    <circle cx="250" cy="74" r="5" fill="#fbbf24"/>
+    <!-- 前臂 -->
+    <path d="M250 74 L196 108" stroke="#0284c7" stroke-width="14" stroke-linecap="round"/>
+    <!-- 机械扫描头与双爪 -->
+    <rect x="172" y="102" width="48" height="22" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-width="2"/>
+    <path d="M174 118 L156 138 M218 118 L236 138" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="196" cy="124" r="5" fill="#22d3ee"/>
+    <!-- 激光扫描扇面照射下方纸箱 -->
+    <polygon points="196,126 95,235 295,235" fill="url(#laserBeam)"/>
+  </g>
+
+  <!-- 中心集货大纸箱与扫码线 -->
+  <g transform="translate(150, 186)">
+    <!-- 扫描角标 -->
+    <path d="M24 38V14h26M350 14h26v24M24 260v24h26M350 284h26v-24" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/>
+    <!-- 等距大纸箱 -->
+    <polygon points="200,48 326,110 200,172 74,110" fill="#d97706" stroke="#fbbf24" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="74,110 200,172 200,268 74,206" fill="#92400e" stroke="#fbbf24" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="326,110 200,172 200,268 326,206" fill="#b45309" stroke="#fbbf24" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- 封箱青色封条 -->
+    <polygon points="182,57 218,75 218,163 182,145" fill="#22d3ee" fill-opacity="0.9"/>
+    <polygon points="182,163 218,181 218,214 182,196" fill="#22d3ee" fill-opacity="0.9"/>
+    <!-- 右上角绿色质检验收盾 -->
+    <circle cx="322" cy="84" r="34" fill="#064e3b" stroke="#10b981" stroke-width="3.5"/>
+    <path d="M307 84l10 10 21-22" fill="none" stroke="#34d399" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- 水平扫描激光线 -->
+    <line x1="46" y1="150" x2="354" y2="150" stroke="#22d3ee" stroke-width="2.5" stroke-opacity="0.85"/>
+  </g>
+
+  <!-- 底部信息卡片 -->
+  <rect x="64" y="492" width="572" height="136" rx="22" fill="#0b1426" fill-opacity="0.94" stroke="#1e3a5f" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-weight="800" text-anchor="middle">
+    <rect x="92" y="518" width="154" height="44" rx="12" fill="#13223b" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="169" y="545" fill="#22d3ee" font-size="14">FACTORY PRICE</text>
+    <rect x="273" y="518" width="154" height="44" rx="12" fill="#13223b" stroke="#10b981" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="350" y="545" fill="#34d399" font-size="14">PHOTO QC</text>
+    <rect x="454" y="518" width="154" height="44" rx="12" fill="#13223b" stroke="#f59e0b" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="531" y="545" fill="#fbbf24" font-size="14">REPACK &amp; LCL</text>
+  </g>
+  <text x="350" y="602" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.5">30-DAY FREE CHINA WAREHOUSE STORAGE</text>
+</svg>
