@@ -144,7 +144,9 @@
       calcHud: "MECH CARGO TELEMETRY // LCL",
       hudArmor: "ARMOR SPEC",
       hudPrice: "DUAL-TIER PRICING",
-      hudShip: "LCL LOGISTICS"
+      hudShip: "LCL LOGISTICS",
+      era1: "Film I · Heavy Classics (5)",
+      era2: "Film II · Uprising Tech (5)"
     },
     zh: {
       brandSub: "中国源头直采 → 霍尼亚拉海运专线",
@@ -245,21 +247,25 @@
       calcHud: "机甲重工海运测算终端 // LCL",
       hudArmor: "核心战甲参数",
       hudPrice: "拼团 & 工厂阶梯价",
-      hudShip: "海运直达指标"
+      hudShip: "海运直达指标",
+      era1: "第一部 · 重工经典 (5)",
+      era2: "第二部 · 敏捷未来 (5)"
     }
   };
 
-  /* ---------------- 4 台《环太平洋》机甲托举舱配置 ---------------- */
+  /* ---------------- 10 台《环太平洋》机甲托举舱配置（第一部5台 + 第二部5台） ---------------- */
   const MECH_BAYS = [
     {
       id: "bay1",
+      era: 1,
       stageImg: "assets/img/mech-stage-clean.jpg",
       pid: "pr-sol-300",
       cutout: "assets/img/cutouts/pr-sol-300.png",
       code: "MARK-III",
-      tab: { en: "MARK-III · Solar Lift", zh: "MARK-III · 核能托举路灯" },
-      mode: { en: "DUAL-PALM ENERGY LIFT", zh: "双掌核能托举模式" },
-      watermark: "MARK-III // ENERGY LIFT",
+      name: { en: "Gipsy Danger", zh: "危险流浪者" },
+      tab: { en: "Gipsy Danger · Solar Light", zh: "危险流浪者 · 太阳能路灯" },
+      mode: { en: "GIPSY DANGER · DUAL-TURBINE LIFT", zh: "危险流浪者 · 双涡轮核能托举" },
+      watermark: "GIPSY DANGER // MK-III",
       rim: "#f59e0b",
       holo: "#22d3ee",
       leftTitle: { en: "IP67 // STORM-PROOF ARMOR", zh: "IP67 // 暴雨防台风压铸铝甲" },
@@ -268,13 +274,32 @@
     },
     {
       id: "bay2",
+      era: 1,
+      stageImg: "assets/img/mech-crimson.webp",
+      pid: "pr-app-bula",
+      cutout: "assets/img/cutouts/pr-app-bula.png",
+      code: "MARK-IV",
+      name: { en: "Crimson Typhoon", zh: "暴风赤红" },
+      tab: { en: "Crimson Typhoon · Island Shirt", zh: "暴风赤红 · 大码花衬衫" },
+      mode: { en: "CRIMSON TYPHOON · TRI-ARM SCAN", zh: "暴风赤红 · 三臂战术扫描陈列" },
+      watermark: "CRIMSON TYPHOON // MK-IV",
+      rim: "#ef4444",
+      holo: "#34d399",
+      leftTitle: { en: "XL–6XL // PACIFIC ISLAND FIT", zh: "XL–6XL // 南太专版大码剪裁" },
+      leftDesc: { en: "Breathable cotton-linen · Sunday church & office favorite.", zh: "透气棉麻活性印染，礼拜/政务高频拼团爆款。" },
+      shipDesc: { en: "Ultra-Compact 0.004 CBM · Highest Profit / CBM", zh: "单件仅 0.004 方 · 海运拼箱每立方利润之王" }
+    },
+    {
+      id: "bay3",
+      era: 1,
       stageImg: "assets/img/mech-cherno.webp",
       pid: "pr-hw-pmp",
       cutout: "assets/img/cutouts/pr-hw-pmp.png",
       code: "MARK-I",
-      tab: { en: "MARK-I · Heavy Agro", zh: "MARK-I · 重装工业水泵" },
-      mode: { en: "HEAVY INDUSTRIAL CHASSIS", zh: "重装工业底座承重模式" },
-      watermark: "MARK-I // HEAVY BAY",
+      name: { en: "Cherno Alpha", zh: "切尔诺阿尔法" },
+      tab: { en: "Cherno Alpha · Heavy Pump", zh: "切尔诺阿尔法 · 工业水泵" },
+      mode: { en: "CHERNO ALPHA · TESLA HEAVY BAY", zh: "切尔诺阿尔法 · 特斯拉重装底座" },
+      watermark: "CHERNO ALPHA // MK-I",
       rim: "#10b981",
       holo: "#34d399",
       leftTitle: { en: "30m³/h // HEAVY DUTY PUMP", zh: "30m³/h // 7匹防撞工程水泵" },
@@ -282,29 +307,118 @@
       shipDesc: { en: "B2B Hardware Core · Consolidated LCL Pallet", zh: "当地五金店 B2B 供货核心 · 正规木托海运" }
     },
     {
-      id: "bay3",
-      stageImg: "assets/img/mech-crimson.webp",
-      pid: "pr-app-bula",
-      cutout: "assets/img/cutouts/pr-app-bula.png",
-      code: "MARK-VII",
-      tab: { en: "MARK-VII · Holo Apparel", zh: "MARK-VII · 全息大码花衫" },
-      mode: { en: "HOLOGRAPHIC LEVITATION", zh: "高速流线悬浮陈列模式" },
-      watermark: "MARK-VII // HOLO LIFT",
+      id: "bay4",
+      era: 1,
+      stageImg: "assets/img/mech-striker.webp",
+      pid: "pr-sol-fan",
+      cutout: "assets/img/cutouts/pr-sol-fan.png",
+      code: "MARK-V",
+      name: { en: "Striker Eureka", zh: "尤里卡突袭者" },
+      tab: { en: "Striker Eureka · Solar Fan", zh: "尤里卡突袭者 · 太阳能风扇" },
+      mode: { en: "STRIKER EUREKA · DIGITAL CORE", zh: "尤里卡突袭者 · 澳新五代快充底座" },
+      watermark: "STRIKER EUREKA // MK-V",
       rim: "#38bdf8",
-      holo: "#818cf8",
-      leftTitle: { en: "XL–6XL // PACIFIC ISLAND FIT", zh: "XL–6XL // 南太专版大码剪裁" },
-      leftDesc: { en: "Breathable cotton-linen · Sunday church & office favorite.", zh: "透气棉麻活性印染，礼拜/政务高频拼团爆款。" },
-      shipDesc: { en: "Ultra-Compact 0.004 CBM · Highest Profit / CBM", zh: "单件仅 0.004 方 · 海运拼箱每立方利润之王" }
+      holo: "#22d3ee",
+      leftTitle: { en: "18000MAH // OVERNIGHT COOLING", zh: "18000mAh // 停电整夜蓄电送风" },
+      leftDesc: { en: "AC/DC dual charge + USB phone output for humid islands.", zh: "市电太阳能双充带USB输出，南太家庭高频刚需。" },
+      shipDesc: { en: "Fast LCL Turnover · Safe LiFePO4 Battery Spec", zh: "磷酸铁锂安全电芯 · 广深仓合规电池海运" }
     },
     {
-      id: "bay4",
+      id: "bay5",
+      era: 1,
+      stageImg: "assets/img/mech-coyote.webp",
+      pid: "pr-hw-tarp",
+      cutout: "assets/img/cutouts/pr-hw-tarp.png",
+      code: "MARK-I",
+      name: { en: "Coyote Tango", zh: "探戈狼" },
+      tab: { en: "Coyote Tango · Heavy Tarp", zh: "探戈狼 · 防风防水篷布" },
+      mode: { en: "COYOTE TANGO · MORTAR ARMOR", zh: "探戈狼 · 迫击炮重装防护台" },
+      watermark: "COYOTE TANGO // MK-I",
+      rim: "#f59e0b",
+      holo: "#94a3b8",
+      leftTitle: { en: "240G/M² // CYCLONE-GRADE PE", zh: "240g/m² // 抗台风双面加厚篷布" },
+      leftDesc: { en: "Heat-sealed seams + brass grommets for boats & roofs.", zh: "热合防漏边+加密铜扣眼，渔船防雨与工地遮盖刚需。" },
+      shipDesc: { en: "Bale Compression · Ultra-Low Freight Cost", zh: "压缩打捆装箱 · 运费占比极低的高复购耗材" }
+    },
+    {
+      id: "bay6",
+      era: 2,
+      stageImg: "assets/img/mech-avenger.webp",
+      pid: "pr-sol-kit",
+      cutout: "assets/img/cutouts/pr-sol-kit.png",
+      code: "MARK-VI",
+      name: { en: "Gipsy Avenger", zh: "复仇流浪者" },
+      tab: { en: "Gipsy Avenger · Solar Kit", zh: "复仇流浪者 · 家用太阳能套件" },
+      mode: { en: "GIPSY AVENGER · GRAVITY SLING", zh: "复仇流浪者 · 六代双涡轮全能舱" },
+      watermark: "GIPSY AVENGER // MK-VI",
+      rim: "#38bdf8",
+      holo: "#60a5fa",
+      leftTitle: { en: "100W // OFF-GRID HOME POWER", zh: "100W // 一机四灯全屋离线供电" },
+      leftDesc: { en: "Foldable panel + 4 hanging bulbs + phone USB bank.", zh: "折叠光伏板配4个吊灯+手机充，偏远村落整套包办。" },
+      shipDesc: { en: "Village Group-Buy Hit · Ready Gift-Box Pack", zh: "部落社区团购王牌 · 原厂彩盒抗摔包装" }
+    },
+    {
+      id: "bay7",
+      era: 2,
+      stageImg: "assets/img/mech-athena.webp",
+      pid: "pr-app-drs",
+      cutout: "assets/img/cutouts/pr-app-drs.png",
+      code: "MARK-VI",
+      name: { en: "Saber Athena", zh: "军刀雅典娜" },
+      tab: { en: "Saber Athena · Maxi Dress", zh: "军刀雅典娜 · 礼拜长裙" },
+      mode: { en: "SABER ATHENA · HOLO LEVITATION", zh: "军刀雅典娜 · 高机动悬浮陈列" },
+      watermark: "SABER ATHENA // MK-VI",
+      rim: "#fb923c",
+      holo: "#22d3ee",
+      leftTitle: { en: "XL–5XL // SUNDAY CHURCH EDITION", zh: "XL–5XL // 南太星期日礼拜长裙" },
+      leftDesc: { en: "Drape-soft tropical floral prints tailored for island women.", zh: "垂顺凉感热带印花长裙，周末教会礼拜必囤款。" },
+      shipDesc: { en: "Featherlight Parcel · High Margin Apparel", zh: "单条仅 0.005 方 · 轻抛拼箱利润极高" }
+    },
+    {
+      id: "bay8",
+      era: 2,
+      stageImg: "assets/img/mech-phoenix.webp",
+      pid: "pr-hw-kit",
+      cutout: "assets/img/cutouts/pr-hw-kit.png",
+      code: "MARK-V",
+      name: { en: "Bracer Phoenix", zh: "凤凰游击士" },
+      tab: { en: "Bracer Phoenix · Tool Chest", zh: "凤凰游击士 · 船用工具箱" },
+      mode: { en: "BRACER PHOENIX · VORTEX FORGE", zh: "凤凰游击士 · 重装三管炮台承重" },
+      watermark: "BRACER PHOENIX // MK-V",
+      rim: "#f59e0b",
+      holo: "#fbbf24",
+      leftTitle: { en: "108PC // MARINE CR-V ALLOY", zh: "108件 // 船用防锈铬钒钢套筒" },
+      leftDesc: { en: "Salt-mist resistant ratchet set for outboards & pickups.", zh: "耐海风防盐雾处理，修舷外机与皮卡一站配齐。" },
+      shipDesc: { en: "Heavy Hardware Tier · Sea Freight Ideal", zh: "重铁工具海运优势大 · 五金店稳定补货款" }
+    },
+    {
+      id: "bay9",
+      era: 2,
+      stageImg: "assets/img/mech-bravo.webp",
+      pid: "pr-sol-lan",
+      cutout: "assets/img/cutouts/pr-sol-lan.png",
+      code: "MARK-VI",
+      name: { en: "Guardian Bravo", zh: "英勇保护者" },
+      tab: { en: "Guardian Bravo · Solar Lantern", zh: "英勇保护者 · 露营太阳能灯" },
+      mode: { en: "GUARDIAN BRAVO · ARC SHIELD", zh: "英勇保护者 · 电弧光环守护舱" },
+      watermark: "GUARDIAN BRAVO // MK-VI",
+      rim: "#60a5fa",
+      holo: "#38bdf8",
+      leftTitle: { en: "360° // DROP-PROOF CAMP LIGHT", zh: "360° // 抗摔防水应急手提营灯" },
+      leftDesc: { en: "Top solar cap + crank backup + emergency USB port.", zh: "顶部光伏板+手摇应急充电，夜航捕鱼必备。" },
+      shipDesc: { en: "High Box Density · Fast Cashback SKU", zh: "装箱密度高 · 当地小卖部快消走量款" }
+    },
+    {
+      id: "bay10",
+      era: 2,
       stageImg: "assets/img/mech-obsidian.webp",
       pid: "pr-hw-cut",
       cutout: "assets/img/cutouts/pr-hw-cut.png",
       code: "MARK-X",
-      tab: { en: "MARK-X · Obsidian Cut", zh: "MARK-X · 黑曜石割草重机" },
-      mode: { en: "OBSIDIAN THERMAL CORE", zh: "黑曜石暗能限定舱" },
-      watermark: "MARK-X // OBSIDIAN BAY",
+      name: { en: "Obsidian Fury", zh: "狂怒黑曜石" },
+      tab: { en: "Obsidian Fury · Brush Cutter", zh: "狂怒黑曜石 · 割草重机" },
+      mode: { en: "OBSIDIAN FURY · THERMAL CORE", zh: "狂怒黑曜石 · 暗能热裂纹限定舱" },
+      watermark: "OBSIDIAN FURY // MK-X",
       rim: "#ef4444",
       holo: "#f97316",
       leftTitle: { en: "52CC // PRO BRUSH CUTTER", zh: "52cc // 热带开荒割草重机" },
@@ -544,7 +658,9 @@
   }
 
   function renderMechStage() {
-    const bay = MECH_BAYS.find((b) => b.id === state.bay) || MECH_BAYS[0];
+    const bayIdx = Math.max(0, MECH_BAYS.findIndex((b) => b.id === state.bay));
+    const bay = MECH_BAYS[bayIdx] || MECH_BAYS[0];
+    const eraBays = MECH_BAYS.filter((b) => b.era === bay.era);
     const p = byId.get(bay.pid) || DATA.products[0];
     const mount = $("#mechHeroMount");
     if (!mount || !p) return;
@@ -581,8 +697,12 @@
             <a class="btn btn--primary btn--sm" href="#catalog-section">${icon("bag")} ${esc(t("heroBtnShop"))}</a>
             <a class="btn btn--warm btn--sm" href="#lcl-section">${icon("calc")} ${esc(t("heroBtnCalc"))}</a>
           </div>
-          <div class="bay-tabs" role="tablist" aria-label="Jaeger Bay Selector">
-            ${MECH_BAYS.map((b) => `
+          <div class="era-tabs" role="tablist" aria-label="Film Era Selector">
+            <button type="button" class="era-tab ${bay.era === 1 ? "active" : ""}" data-era="1">${esc(t("era1"))}</button>
+            <button type="button" class="era-tab ${bay.era === 2 ? "active" : ""}" data-era="2">${esc(t("era2"))}</button>
+          </div>
+          <div class="bay-tabs" id="bayTabs" role="tablist" aria-label="Jaeger Bay Selector">
+            ${eraBays.map((b) => `
               <button type="button" class="bay-tab ${b.id === bay.id ? "active" : ""}" data-bay="${b.id}" style="--bay-accent:${b.rim}">
                 <i></i><span>${esc(b.tab[state.lang])}</span>
               </button>`).join("")}
@@ -590,7 +710,7 @@
         </div>
       </div>
 
-      <div class="shatterdome-stage stage--${bay.id}" id="shatterStage" style="--bay-rim:${bay.rim};--bay-holo:${bay.holo}">
+      <div class="shatterdome-stage stage--${bay.id} stage--era${bay.era}" id="shatterStage" style="--bay-rim:${bay.rim};--bay-holo:${bay.holo}">
         <!-- Z-1: 机库底图 + 氛围染色 + 比例尺直升机 + 机甲代号水印 -->
         <div class="stage-layer stage-bg">
           <img src="${bay.stageImg}" alt="Pacific Rim Shatterdome Mech Bay" class="stage-bg__img" />
@@ -635,9 +755,12 @@
           ${hudMr}
         </div>
 
-        <!-- Z-4: 前景机械护持扫描边框 + 底部活体神经元连接按钮 -->
+        <!-- Z-4: 前景机械护持扫描边框 + 序号 + 左右切换 + 底部活体神经元连接按钮 -->
         <div class="stage-layer stage-fg">
           <div class="stage-scanlines"></div>
+          <div class="stage-counter">${bayIdx + 1} / ${MECH_BAYS.length}</div>
+          <button type="button" class="stage-nav stage-nav--prev" data-bay-nav="-1" aria-label="Previous Jaeger">&#8249;</button>
+          <button type="button" class="stage-nav stage-nav--next" data-bay-nav="1" aria-label="Next Jaeger">&#8250;</button>
           <div class="stage-cta">
             <button type="button" class="btn-drift" data-drift-add="${p.id}">
               <span class="btn-drift__clamp btn-drift__clamp--l"></span>
@@ -679,11 +802,39 @@
       </div>
     `;
     bindStageParallax();
+    const tabsEl = $("#bayTabs");
+    const activeTab = tabsEl?.querySelector(".bay-tab.active");
+    if (tabsEl && activeTab) {
+      const targetLeft = activeTab.offsetLeft - (tabsEl.clientWidth - activeTab.clientWidth) / 2;
+      tabsEl.scrollTo({ left: Math.max(0, targetLeft), behavior: "smooth" });
+    }
+  }
+
+  function stepMechBay(delta) {
+    const idx = Math.max(0, MECH_BAYS.findIndex((b) => b.id === state.bay));
+    const next = (idx + delta + MECH_BAYS.length) % MECH_BAYS.length;
+    state.bay = MECH_BAYS[next].id;
+    renderMechStage();
   }
 
   function bindStageParallax() {
     const stage = $("#shatterStage");
-    if (!stage || !matchMedia("(hover: hover)").matches) return;
+    if (!stage) return;
+    let tx = 0, ty = 0;
+    stage.addEventListener("touchstart", (e) => {
+      if (!e.touches?.[0]) return;
+      tx = e.touches[0].clientX;
+      ty = e.touches[0].clientY;
+    }, { passive: true });
+    stage.addEventListener("touchend", (e) => {
+      if (!e.changedTouches?.[0]) return;
+      const dx = e.changedTouches[0].clientX - tx;
+      const dy = e.changedTouches[0].clientY - ty;
+      if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+        stepMechBay(dx < 0 ? 1 : -1);
+      }
+    }, { passive: true });
+    if (!matchMedia("(hover: hover)").matches) return;
     stage.addEventListener("mousemove", (e) => {
       const r = stage.getBoundingClientRect();
       const x = ((e.clientX - r.left) / r.width - 0.5) * 2;
@@ -1015,6 +1166,21 @@
       renderCatalogGrid();
       updateCalc();
       renderCart();
+      return;
+    }
+    const eraBtn = el.closest("[data-era]");
+    if (eraBtn) {
+      const era = Number(eraBtn.dataset.era);
+      const first = MECH_BAYS.find((b) => b.era === era);
+      if (first) {
+        state.bay = first.id;
+        renderMechStage();
+      }
+      return;
+    }
+    const navBtn = el.closest("[data-bay-nav]");
+    if (navBtn) {
+      stepMechBay(Number(navBtn.dataset.bayNav) || 1);
       return;
     }
     const bayBtn = el.closest("[data-bay]");
