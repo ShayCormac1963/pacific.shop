@@ -260,7 +260,7 @@
       era: 1,
       stageImg: "assets/img/mech-gipsy.webp?v=5",
       pid: "pr-sol-300",
-      cutout: "assets/img/cutouts/pr-sol-300.png",
+      cutout: "assets/img/cutouts/pr-sol-300.png?v=6",
       code: "MARK-III",
       name: { en: "Gipsy Danger", zh: "危险流浪者" },
       tab: { en: "Gipsy Danger · Solar Light", zh: "危险流浪者 · 太阳能路灯" },
@@ -277,7 +277,7 @@
       era: 1,
       stageImg: "assets/img/mech-crimson.webp?v=5",
       pid: "pr-app-bula",
-      cutout: "assets/img/cutouts/pr-app-bula.png",
+      cutout: "assets/img/cutouts/pr-app-bula.png?v=6",
       code: "MARK-IV",
       name: { en: "Crimson Typhoon", zh: "暴风赤红" },
       tab: { en: "Crimson Typhoon · Island Shirt", zh: "暴风赤红 · 大码花衬衫" },
@@ -294,7 +294,7 @@
       era: 1,
       stageImg: "assets/img/mech-cherno.webp?v=5",
       pid: "pr-hw-pmp",
-      cutout: "assets/img/cutouts/pr-hw-pmp.png",
+      cutout: "assets/img/cutouts/pr-hw-pmp.png?v=6",
       code: "MARK-I",
       name: { en: "Cherno Alpha", zh: "切尔诺阿尔法" },
       tab: { en: "Cherno Alpha · Heavy Pump", zh: "切尔诺阿尔法 · 工业水泵" },
@@ -311,7 +311,7 @@
       era: 1,
       stageImg: "assets/img/mech-striker.webp?v=5",
       pid: "pr-sol-fan",
-      cutout: "assets/img/cutouts/pr-sol-fan.png",
+      cutout: "assets/img/cutouts/pr-sol-fan.png?v=6",
       code: "MARK-V",
       name: { en: "Striker Eureka", zh: "尤里卡突袭者" },
       tab: { en: "Striker Eureka · Solar Fan", zh: "尤里卡突袭者 · 太阳能风扇" },
@@ -328,7 +328,7 @@
       era: 1,
       stageImg: "assets/img/mech-coyote.webp?v=5",
       pid: "pr-hw-tarp",
-      cutout: "assets/img/cutouts/pr-hw-tarp.png",
+      cutout: "assets/img/cutouts/pr-hw-tarp.png?v=6",
       code: "MARK-I",
       name: { en: "Coyote Tango", zh: "探戈狼" },
       tab: { en: "Coyote Tango · Heavy Tarp", zh: "探戈狼 · 防风防水篷布" },
@@ -345,7 +345,7 @@
       era: 2,
       stageImg: "assets/img/mech-avenger.webp?v=5",
       pid: "pr-sol-kit",
-      cutout: "assets/img/cutouts/pr-sol-kit.png",
+      cutout: "assets/img/cutouts/pr-sol-kit.png?v=6",
       code: "MARK-VI",
       name: { en: "Gipsy Avenger", zh: "复仇流浪者" },
       tab: { en: "Gipsy Avenger · Solar Kit", zh: "复仇流浪者 · 家用太阳能套件" },
@@ -361,42 +361,42 @@
       id: "bay7",
       era: 2,
       stageImg: "assets/img/mech-athena.webp?v=5",
-      pid: "pr-app-drs",
-      cutout: "assets/img/cutouts/pr-app-drs.png",
+      pid: "pr-hw-kit",
+      cutout: "assets/img/cutouts/pr-hw-kit.png?v=6",
       code: "MARK-VI",
       name: { en: "Saber Athena", zh: "军刀雅典娜" },
-      tab: { en: "Saber Athena · Maxi Dress", zh: "军刀雅典娜 · 礼拜长裙" },
+      tab: { en: "Saber Athena · Tool Chest", zh: "军刀雅典娜 · 船用工具箱" },
       mode: { en: "SABER ATHENA · HOLO LEVITATION", zh: "军刀雅典娜 · 高机动悬浮陈列" },
       watermark: "SABER ATHENA // MK-VI",
       rim: "#fb923c",
       holo: "#22d3ee",
-      leftTitle: { en: "XL–5XL // SUNDAY CHURCH EDITION", zh: "XL–5XL // 南太星期日礼拜长裙" },
-      leftDesc: { en: "Drape-soft tropical floral prints tailored for island women.", zh: "垂顺凉感热带印花长裙，周末教会礼拜必囤款。" },
-      shipDesc: { en: "Featherlight Parcel · High Margin Apparel", zh: "单条仅 0.005 方 · 轻抛拼箱利润极高" }
+      leftTitle: { en: "108PC // MARINE CR-V ALLOY", zh: "108件 // 船用防锈铬钒钢套筒" },
+      leftDesc: { en: "Salt-mist resistant ratchet set for outboards & pickups.", zh: "耐海风防盐雾处理，修舷外机与皮卡一站配齐。" },
+      shipDesc: { en: "Heavy Hardware Tier · Sea Freight Ideal", zh: "重铁工具海运优势大 · 五金店稳定补货款" }
     },
     {
       id: "bay8",
       era: 2,
       stageImg: "assets/img/mech-phoenix.webp?v=5",
-      pid: "pr-hw-kit",
-      cutout: "assets/img/cutouts/pr-hw-kit.png",
+      pid: "pr-app-drs",
+      cutout: "assets/img/cutouts/pr-app-drs.png?v=6",
       code: "MARK-V",
       name: { en: "Bracer Phoenix", zh: "凤凰游击士" },
-      tab: { en: "Bracer Phoenix · Tool Chest", zh: "凤凰游击士 · 船用工具箱" },
+      tab: { en: "Bracer Phoenix · Maxi Dress", zh: "凤凰游击士 · 礼拜长裙" },
       mode: { en: "BRACER PHOENIX · VORTEX FORGE", zh: "凤凰游击士 · 重装三管炮台承重" },
       watermark: "BRACER PHOENIX // MK-V",
       rim: "#f59e0b",
       holo: "#fbbf24",
-      leftTitle: { en: "108PC // MARINE CR-V ALLOY", zh: "108件 // 船用防锈铬钒钢套筒" },
-      leftDesc: { en: "Salt-mist resistant ratchet set for outboards & pickups.", zh: "耐海风防盐雾处理，修舷外机与皮卡一站配齐。" },
-      shipDesc: { en: "Heavy Hardware Tier · Sea Freight Ideal", zh: "重铁工具海运优势大 · 五金店稳定补货款" }
+      leftTitle: { en: "XL–5XL // SUNDAY CHURCH EDITION", zh: "XL–5XL // 南太星期日礼拜长裙" },
+      leftDesc: { en: "Drape-soft tropical floral prints tailored for island women.", zh: "垂顺凉感热带印花长裙，周末教会礼拜必囤款。" },
+      shipDesc: { en: "Featherlight Parcel · High Margin Apparel", zh: "单条仅 0.005 方 · 轻抛拼箱利润极高" }
     },
     {
       id: "bay9",
       era: 2,
       stageImg: "assets/img/mech-bravo.webp?v=5",
       pid: "pr-sol-lan",
-      cutout: "assets/img/cutouts/pr-sol-lan.png",
+      cutout: "assets/img/cutouts/pr-sol-lan.png?v=6",
       code: "MARK-VI",
       name: { en: "Guardian Bravo", zh: "英勇保护者" },
       tab: { en: "Guardian Bravo · Solar Lantern", zh: "英勇保护者 · 露营太阳能灯" },
@@ -413,7 +413,7 @@
       era: 2,
       stageImg: "assets/img/mech-obsidian.webp?v=5",
       pid: "pr-hw-cut",
-      cutout: "assets/img/cutouts/pr-hw-cut.png",
+      cutout: "assets/img/cutouts/pr-hw-cut.png?v=6",
       code: "MARK-X",
       name: { en: "Obsidian Fury", zh: "狂怒黑曜石" },
       tab: { en: "Obsidian Fury · Brush Cutter", zh: "狂怒黑曜石 · 割草重机" },
@@ -743,16 +743,15 @@
             <img src="${bay.cutout}" alt="${esc(p.title[state.lang])}" />
           </div>
           <svg class="stage-leaders" viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true">
-            <polyline points="370,195 408,195 452,238" fill="none" stroke="var(--bay-holo)" stroke-width="1.8"/>
-            <circle cx="452" cy="238" r="4" fill="var(--bay-holo)"/>
-            <polyline points="682,174 634,174 562,226" fill="none" stroke="var(--bay-rim)" stroke-width="1.8"/>
-            <circle cx="562" cy="226" r="4" fill="var(--bay-rim)"/>
-            <polyline points="702,276 638,276 575,268" fill="none" stroke="var(--bay-holo)" stroke-width="1.8"/>
-            <circle cx="575" cy="268" r="4" fill="var(--bay-holo)"/>
+            <polyline points="315,245 365,245 415,325" fill="none" stroke="var(--bay-holo)" stroke-width="1.8"/>
+            <circle cx="415" cy="325" r="4" fill="var(--bay-holo)"/>
+            <polyline points="680,205 632,205 582,312" fill="none" stroke="var(--bay-rim)" stroke-width="1.8"/>
+            <circle cx="582" cy="312" r="4" fill="var(--bay-rim)"/>
+            <polyline points="680,365 628,365 588,350" fill="none" stroke="var(--bay-holo)" stroke-width="1.8"/>
+            <circle cx="588" cy="350" r="4" fill="var(--bay-holo)"/>
           </svg>
           ${hudLeft}
-          ${hudTr}
-          ${hudMr}
+          <div class="hud-right-stack">${hudTr}${hudMr}</div>
         </div>
 
         <!-- Z-4: 前景机械护持扫描边框 + 序号 + 左右切换 + 底部活体神经元连接按钮 -->
