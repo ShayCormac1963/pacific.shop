@@ -1248,6 +1248,16 @@
   $("#menuBtn").addEventListener("click", () => openLayer($("#menuDrawer")));
   window.addEventListener("scroll", () => $("#header").classList.toggle("scrolled", scrollY > 8), { passive: true });
 
+  function preloadMechAssets() {
+    const urls = [];
+    MECH_BAYS.forEach((b) => { urls.push(b.stageImg, b.cutout); });
+    const run = () => {
+      urls.forEach((src) => { const im = new Image(); im.decoding = "async"; im.src = src; });
+    };
+    if ("requestIdleCallback" in window) requestIdleCallback(run, { timeout: 1500 });
+    else setTimeout(run, 500);
+  }
+
   /* ---------------- 启动 ---------------- */
   $("#fabWhatsapp").href = `https://wa.me/${CONTACT.whatsapp}`;
   $("#fabMessenger").href = CONTACT.messengerUrl;
@@ -1257,4 +1267,5 @@
   renderFooter();
   renderCart();
   setupSearch();
+  preloadMechAssets();
 })();
